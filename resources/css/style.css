@@ -1,0 +1,42 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3.125rem;
+  font-weight: normal;
+}
+
+h2 {
+  font-size: 2.625rem;
+  font-weight: 300;
+}
+
+p {
+  color: gray;
+  font-size: 1.3125rem;
+}
+
+.cta {
+  color: aquamarine;
+  font-size: 1rem;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+}
